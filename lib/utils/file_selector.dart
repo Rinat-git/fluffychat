@@ -1,13 +1,13 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:file_picker/file_picker.dart';
 import 'package:file_selector/file_selector.dart';
-import 'package:fluffychat/widgets/app_lock.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:flutter/widgets.dart';
+import 'package:qazchatmatrix/widgets/app_lock.dart';
+import 'package:qazchatmatrix/widgets/future_loading_dialog.dart';
 
 Future<List<XFile>> selectFiles(
   BuildContext context, {

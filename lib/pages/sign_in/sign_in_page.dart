@@ -1,19 +1,19 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
-import 'package:fluffychat/pages/sign_in/view_model/sign_in_view_model.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/sign_in_flows/check_homeserver.dart';
-import 'package:fluffychat/widgets/layouts/login_scaffold.dart';
-import 'package:fluffychat/widgets/matrix.dart';
-import 'package:fluffychat/widgets/view_model_builder.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/config/themes.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/pages/sign_in/view_model/model/public_homeserver_data.dart';
+import 'package:qazchatmatrix/pages/sign_in/view_model/sign_in_view_model.dart';
+import 'package:qazchatmatrix/utils/localized_exception_extension.dart';
+import 'package:qazchatmatrix/utils/sign_in_flows/check_homeserver.dart';
+import 'package:qazchatmatrix/widgets/layouts/login_scaffold.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
+import 'package:qazchatmatrix/widgets/view_model_builder.dart';
 import 'package:url_launcher/url_launcher_string.dart';
 
 class SignInPage extends StatelessWidget {

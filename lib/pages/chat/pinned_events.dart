@@ -1,18 +1,18 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:async';
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/pages/chat/chat_app_bar_list_tile.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_modal_action_popup.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/pages/chat/chat.dart';
+import 'package:qazchatmatrix/pages/chat/chat_app_bar_list_tile.dart';
+import 'package:qazchatmatrix/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/show_modal_action_popup.dart';
+import 'package:qazchatmatrix/widgets/future_loading_dialog.dart';
 
 class PinnedEvents extends StatelessWidget {
   final ChatController controller;

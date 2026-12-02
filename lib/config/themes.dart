@@ -1,12 +1,12 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/setting_keys.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
 
 abstract class FluffyThemes {
   static const double columnWidth = 380.0;

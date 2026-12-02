@@ -1,7 +1,7 @@
-name: fluffychat
-title: FluffyChat Matrix Messenger
+name: QazChatMatrix
+title: QazChatMatrix Matrix Messenger
 base: core24
-adopt-info: fluffychat
+adopt-info: QazChatMatrix
 license: AGPL-3.0
 summary: The cutest messenger in the Matrix network
 description: |
@@ -11,7 +11,7 @@ description: |
 
   ### Messaging how it should be
 
-  Whether for your friends, your company or local community, FluffyChat supports a variety of features to cover all your daily needs.
+  Whether for your friends, your company or local community, QazChatMatrix supports a variety of features to cover all your daily needs.
 
   #### Easy to use
 
@@ -19,7 +19,7 @@ description: |
 
   #### Secure
 
-  With olm/megolm end-to-end encryption, encrypted message backups and an automated key trust system, FluffyChat is among the most secure messengers available.
+  With olm/megolm end-to-end encryption, encrypted message backups and an automated key trust system, QazChatMatrix is among the most secure messengers available.
 
   #### Decentral
 
@@ -27,7 +27,7 @@ description: |
 
   ### Feature rich and reliable
 
-  From public chats with tens of thousands of participants and polls to custom stickers, spaces, rich moderation tools, and multi-device support, FluffyChat delivers a comprehensive communication suite.
+  From public chats with tens of thousands of participants and polls to custom stickers, spaces, rich moderation tools, and multi-device support, QazChatMatrix delivers a comprehensive communication suite.
 
   #### Secure video calls
 
@@ -35,14 +35,14 @@ description: |
 
   #### Not another walled garden
 
-  We do not build another walled garden! FluffyChat is fully compatible with any other Matrix client like Element, Nheko, Cinny or NeoChat. Learn more at matrix.org.
+  We do not build another walled garden! QazChatMatrix is fully compatible with any other Matrix client like Element, Nheko, Cinny or NeoChat. Learn more at matrix.org.
 
   #### Made by volunteers
 
-  FluffyChat is a non-profit project based on open standards and driven entirely by volunteers. Infrastructure is funded by donations, and participation is open to everyone.
+  QazChatMatrix is a non-profit project based on open standards and driven entirely by volunteers. Infrastructure is funded by donations, and participation is open to everyone.
 
   Join the community: https://matrix.to/#/#fluffy-space:matrix.org
-  Website: http://fluffychat.im
+  Website: http://QazChatMatrix.im
   Microblog: https://troet.cafe/@krille
 
 grade: stable
@@ -80,7 +80,7 @@ parts:
       - llvm-18
     override-prime: ''
 
-  fluffychat:
+  QazChatMatrix:
     after: [flutter-git]
     plugin: nil
     source: .
@@ -126,11 +126,11 @@ slots:
   dbus-svc:
     interface: dbus
     bus: session
-    name: chat.fluffy.fluffychat
+    name: kz.qazchatmatrix
 
 apps:
-  fluffychat:
-    command: bin/fluffychat
+  QazChatMatrix:
+    command: bin/QazChatMatrix
     extensions: [ gnome ]
     plugs:
       - desktop

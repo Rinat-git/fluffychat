@@ -1,13 +1,13 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
 
 class PermissionsListTile extends StatelessWidget {
   final String permissionKey;

@@ -1,19 +1,19 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:io';
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/client_manager.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:matrix/matrix.dart';
 import 'package:path/path.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:path_provider_foundation/path_provider_foundation.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/utils/client_manager.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:universal_html/html.dart' as html;
 
@@ -54,7 +54,7 @@ Future<Directory?> getFileStorageLocation() async {
     late final Directory temporaryDirectory;
     if (PlatformInfos.isIOS) {
       final containerPath = await PathProviderFoundation().getContainerPath(
-        appGroupIdentifier: 'group.im.fluffychat.app',
+        appGroupIdentifier: 'group.kz.qazchatmatrix.app',
       );
       temporaryDirectory = Directory(containerPath!);
     } else if (PlatformInfos.isLinux) {
@@ -63,7 +63,7 @@ Future<Directory?> getFileStorageLocation() async {
       temporaryDirectory = await getTemporaryDirectory();
     }
     return await Directory(
-      join(temporaryDirectory.path, 'fluffychat_download_cache'),
+      join(temporaryDirectory.path, 'QazChatMatrix_download_cache'),
     ).create(recursive: true);
   } on MissingPlatformDirectoryException catch (_) {
     Logs().w(
@@ -142,7 +142,7 @@ Future<MatrixSdkDatabase> _constructDatabase(String clientName) async {
 Future<String> _getDatabaseDirectory() async {
   if (PlatformInfos.isIOS) {
     final containerPath = await PathProviderFoundation().getContainerPath(
-      appGroupIdentifier: 'group.im.fluffychat.app',
+      appGroupIdentifier: 'group.kz.qazchatmatrix.app',
     );
     if (containerPath == null) {
       Logs().w('No container path found for iOS app!');

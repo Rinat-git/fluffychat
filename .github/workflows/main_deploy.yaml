@@ -24,15 +24,15 @@ jobs:
       - run: flutter pub get
       - name: Build Release Web
         run: flutter build web --dart-define=FLUTTER_WEB_CANVASKIT_URL=canvaskit/ --release --source-maps --base-href "/nightly/"
-      - name: Clone fluffychat website
-        run: git clone https://github.com/krille-chan/fluffychat-website.git
+      - name: Clone QazChatMatrix website
+        run: git clone https://github.com/krille-chan/QazChatMatrix-website.git
       - name: Build website
-        working-directory: fluffychat-website
+        working-directory: QazChatMatrix-website
         run: |
           npm ci
           npm run build
           mv out ../public
-      - name: Copy FluffyChat web into it
+      - name: Copy QazChatMatrix web into it
         run: |
           mkdir public/nightly
           cp -r build/web/* public/nightly/
@@ -42,7 +42,7 @@ jobs:
           personal_token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
           publish_dir: ./public
           publish_branch: gh-pages
-          cname: fluffychat.im
+          cname: QazChatMatrix.im
           keep_files: true
 
   deploy_playstore_internal:

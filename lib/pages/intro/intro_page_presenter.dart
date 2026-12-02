@@ -1,22 +1,22 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:convert';
 
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/pages/intro/intro_page.dart';
-import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/oidc_session_json_extension.dart';
-import 'package:fluffychat/utils/sign_in_flows/check_homeserver.dart';
-import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix_api_lite/utils/logs.dart';
 import 'package:matrix/msc_extensions/msc_2964_oidc_login_flow/msc_2964_oidc_login_flow.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/pages/intro/intro_page.dart';
+import 'package:qazchatmatrix/pages/sign_in/view_model/model/public_homeserver_data.dart';
+import 'package:qazchatmatrix/utils/localized_exception_extension.dart';
+import 'package:qazchatmatrix/utils/matrix_sdk_extensions/oidc_session_json_extension.dart';
+import 'package:qazchatmatrix/utils/sign_in_flows/check_homeserver.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:universal_html/universal_html.dart' as web;
 

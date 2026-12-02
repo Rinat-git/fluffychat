@@ -1,16 +1,16 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:fluffychat/utils/client_download_content_extension.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/flutter_matrix_dart_sdk_database/builder.dart';
 import 'package:matrix/matrix.dart';
 import 'package:path/path.dart' as path;
 import 'package:path_provider/path_provider.dart';
+import 'package:qazchatmatrix/utils/client_download_content_extension.dart';
+import 'package:qazchatmatrix/utils/matrix_sdk_extensions/flutter_matrix_dart_sdk_database/builder.dart';
 
 const notificationAvatarDimension = 128;
 

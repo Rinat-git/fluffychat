@@ -1,14 +1,14 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 // ignore_for_file: depend_on_referenced_packages
 
-import 'package:fluffychat/config/setting_keys.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:matrix/encryption/utils/key_verification.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
@@ -23,7 +23,7 @@ class _FakeNotifications extends FlutterLocalNotificationsPlatform {}
 Future<Client> prepareTestClient({
   bool loggedIn = false,
   Uri? homeserver,
-  String id = 'FluffyChat Widget Test',
+  String id = 'QazChatMatrix Widget Test',
 }) async {
   await setUpVodozemac();
   SharedPreferences.setMockInitialValues({});
@@ -32,7 +32,7 @@ Future<Client> prepareTestClient({
 
   homeserver ??= Uri.parse('https://fakeserver.notexisting');
   final client = Client(
-    'FluffyChat Widget Tests',
+    'QazChatMatrix Widget Tests',
     httpClient: FakeMatrixApi(),
     verificationMethods: {
       KeyVerificationMethod.numbers,

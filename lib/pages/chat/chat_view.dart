@@ -1,27 +1,27 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:ui' as ui;
 
 import 'package:desktop_drop/desktop_drop.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/pages/chat/chat_app_bar_list_tile.dart';
-import 'package:fluffychat/pages/chat/chat_app_bar_title.dart';
-import 'package:fluffychat/pages/chat/chat_event_list.dart';
-import 'package:fluffychat/pages/chat/pinned_events.dart';
-import 'package:fluffychat/pages/chat/reply_display.dart';
-import 'package:fluffychat/utils/account_config.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
-import 'package:fluffychat/widgets/chat_settings_popup_menu.dart';
-import 'package:fluffychat/widgets/matrix.dart';
-import 'package:fluffychat/widgets/mxc_image.dart';
-import 'package:fluffychat/widgets/pulsating_widget.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/themes.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/pages/chat/chat.dart';
+import 'package:qazchatmatrix/pages/chat/chat_app_bar_list_tile.dart';
+import 'package:qazchatmatrix/pages/chat/chat_app_bar_title.dart';
+import 'package:qazchatmatrix/pages/chat/chat_event_list.dart';
+import 'package:qazchatmatrix/pages/chat/pinned_events.dart';
+import 'package:qazchatmatrix/pages/chat/reply_display.dart';
+import 'package:qazchatmatrix/utils/account_config.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
+import 'package:qazchatmatrix/widgets/chat_settings_popup_menu.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
+import 'package:qazchatmatrix/widgets/mxc_image.dart';
+import 'package:qazchatmatrix/widgets/pulsating_widget.dart';
 
 import '../../utils/stream_extension.dart';
 import 'chat_emoji_picker.dart';

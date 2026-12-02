@@ -1,21 +1,21 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/client_download_content_extension.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
-import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
-import 'package:fluffychat/utils/notifications/push_helper.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/widgets/fluffy_chat_app.dart';
-import 'package:fluffychat/widgets/incoming_call_dialog.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/utils/client_download_content_extension.dart';
+import 'package:qazchatmatrix/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:qazchatmatrix/utils/notifications/notification_background_handler.dart';
+import 'package:qazchatmatrix/utils/notifications/push_helper.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
+import 'package:qazchatmatrix/widgets/fluffy_chat_app.dart';
+import 'package:qazchatmatrix/widgets/incoming_call_dialog.dart';
 import 'package:universal_html/html.dart' as html;
 
 final html.AudioElement _audioPlayer = html.AudioElement()
@@ -31,7 +31,7 @@ Future<void> showLocalNotification(
   if (event.type == RtcNotificationContent.eventType &&
       event.tryParseRtcNotificationContent()?.notificationType == .ring) {
     final dialogContext =
-        FluffyChatApp.router.routerDelegate.navigatorKey.currentContext ??
+        QazChatMatrixApp.router.routerDelegate.navigatorKey.currentContext ??
         context;
     showDialog<bool>(
       context: dialogContext,
@@ -40,7 +40,7 @@ Future<void> showLocalNotification(
       if (joinCall != true) return;
       if (!dialogContext.mounted) return;
       setActiveClient(event.room.client);
-      FluffyChatApp.router.go('/rooms/${event.room.id}?action=call');
+      QazChatMatrixApp.router.go('/rooms/${event.room.id}?action=call');
     });
   }
 
@@ -110,17 +110,17 @@ Future<void> showLocalNotification(
         actions: switch (event.type) {
           EventTypes.Message || EventTypes.Encrypted || EventTypes.Sticker => [
             LinuxNotificationAction(
-              key: FluffyChatNotificationActions.markAsRead.name,
+              key: QazChatMatrixNotificationActions.markAsRead.name,
               label: l10n.markAsRead,
             ),
             LinuxNotificationAction(
-              key: FluffyChatNotificationActions.mute.name,
+              key: QazChatMatrixNotificationActions.mute.name,
               label: l10n.mute,
             ),
           ],
           RtcNotificationContent.eventType => [
             LinuxNotificationAction(
-              key: FluffyChatNotificationActions.enterCall.name,
+              key: QazChatMatrixNotificationActions.enterCall.name,
               label: l10n.enterCall,
             ),
           ],
@@ -145,7 +145,7 @@ Future<void> showLocalNotification(
         timestamp: event.originServerTs,
       ),
     ),
-    payload: FluffyChatPushPayload(
+    payload: QazChatMatrixPushPayload(
       client.clientName,
       event.room.id,
       event.eventId,

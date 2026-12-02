@@ -1,15 +1,15 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/matrix.dart';
-import 'package:fluffychat/widgets/typing_animation.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/config/themes.dart';
+import 'package:qazchatmatrix/pages/chat/chat.dart';
+import 'package:qazchatmatrix/widgets/avatar.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
+import 'package:qazchatmatrix/widgets/typing_animation.dart';
 
 class TypingIndicators extends StatelessWidget {
   final ChatController controller;

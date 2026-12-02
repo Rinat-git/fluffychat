@@ -29,30 +29,30 @@ jobs:
       - name: Build Release Web
         run: flutter build web --dart-define=FLUTTER_WEB_CANVASKIT_URL=canvaskit/ --release --source-maps --base-href "/web/"
       - name: Create archive
-        run: tar -czf fluffychat-web.tar.gz build/web/
+        run: tar -czf QazChatMatrix-web.tar.gz build/web/
       - name: Upload Web Build
         uses: actions/upload-artifact@v7
         with:
           name: Web Build
-          path: fluffychat-web.tar.gz
+          path: QazChatMatrix-web.tar.gz
       - name: Upload to release
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
         with:
           upload_url: ${{ github.event.release.upload_url }}
-          asset_path: fluffychat-web.tar.gz
-          asset_name: fluffychat-web.tar.gz
+          asset_path: QazChatMatrix-web.tar.gz
+          asset_name: QazChatMatrix-web.tar.gz
           asset_content_type: application/gzip
-      - name: Clone fluffychat website
-        run: git clone https://github.com/krille-chan/fluffychat-website.git
+      - name: Clone QazChatMatrix website
+        run: git clone https://github.com/krille-chan/QazChatMatrix-website.git
       - name: Build website
-        working-directory: fluffychat-website
+        working-directory: QazChatMatrix-website
         run: |
           npm ci
           npm run build
           mv out ../public
-      - name: Copy FluffyChat web into it
+      - name: Copy QazChatMatrix web into it
         run: |
           mkdir public/web
           mkdir public/nightly
@@ -65,7 +65,7 @@ jobs:
           personal_token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
           publish_dir: ./public
           publish_branch: gh-pages
-          cname: fluffychat.im
+          cname: QazChatMatrix.im
 
   build_apk:
     runs-on: ubuntu-26.04
@@ -96,7 +96,7 @@ jobs:
         with:
           upload_url: ${{ github.event.release.upload_url }}
           asset_path: build/app/outputs/apk/release/app-release.apk
-          asset_name: fluffychat.apk
+          asset_name: QazChatMatrix.apk
           asset_content_type: application/vnd.android.package-archive
 
   build_linux:
@@ -117,15 +117,15 @@ jobs:
       - run: ./flutter/bin/flutter pub get
       - run: ./flutter/bin/flutter build linux --target-platform linux-${{ matrix.arch }}
       - name: Create archive
-        run: tar -czf fluffychat-linux-${{ matrix.arch }}.tar.gz -C build/linux/${{ matrix.arch }}/release/bundle/ .
+        run: tar -czf QazChatMatrix-linux-${{ matrix.arch }}.tar.gz -C build/linux/${{ matrix.arch }}/release/bundle/ .
       - name: Upload to release
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
         with:
           upload_url: ${{ github.event.release.upload_url }}
-          asset_path: fluffychat-linux-${{ matrix.arch }}.tar.gz
-          asset_name: fluffychat-linux-${{ matrix.arch }}.tar.gz
+          asset_path: QazChatMatrix-linux-${{ matrix.arch }}.tar.gz
+          asset_name: QazChatMatrix-linux-${{ matrix.arch }}.tar.gz
           asset_content_type: application/gzip
 
   deploy_snapstore:
@@ -171,8 +171,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
         with:
           upload_url: ${{ github.event.release.upload_url }}
-          asset_path: build/windows/installer/fluffychat-windows-x64-setup.exe
-          asset_name: fluffychat-windows-x64-setup.exe
+          asset_path: build/windows/installer/QazChatMatrix-windows-x64-setup.exe
+          asset_name: QazChatMatrix-windows-x64-setup.exe
           asset_content_type: application/vnd.microsoft.portable-executable
 
   deploy_playstore:
@@ -206,7 +206,7 @@ jobs:
           FDROID_KEY_PASS: ${{ secrets.FDROID_KEY_PASS }}
           PLAYSTORE_DEPLOY_KEY: ${{ secrets.PLAYSTORE_DEPLOY_KEY }}
         run: ./scripts/prepare-android-release.sh
-      # Because of https://ko-fi.com/post/Why-FluffyChat-is-no-longer-available-on-Android-A-A4E426QCYI
+      # Because of https://ko-fi.com/post/Why-QazChatMatrix-is-no-longer-available-on-Android-A-A4E426QCYI
       - name: Remove Android Auto metadata for Play Store
         run: sed -i '/Android Auto/,/automotive_app_desc/d' android/app/src/main/AndroidManifest.xml
       - name: Build Android Release

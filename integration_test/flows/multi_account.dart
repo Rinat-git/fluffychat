@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -11,10 +11,10 @@ import '../utils/fluffy_chat_tester.dart';
 import 'auth_flows.dart';
 
 Future<void> multiAccount(WidgetTester widgetTester) => widgetTester
-    .startFluffyChatTest()
+    .startQazChatMatrixTest()
     .then((tester) => tester._multiAccountAndNotifications());
 
-extension on FluffyChatTester {
+extension on QazChatMatrixTester {
   Future<void> _multiAccountAndNotifications() async {
     await ensureLoggedIn();
 

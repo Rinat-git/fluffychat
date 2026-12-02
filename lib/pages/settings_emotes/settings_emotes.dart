@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -8,18 +8,18 @@ import 'dart:async';
 import 'package:archive/archive.dart'
     if (dart.library.io) 'package:archive/archive_io.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/client_manager.dart';
-import 'package:fluffychat/utils/file_selector.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_file_extension.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' hide Client;
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 import 'package:mime/mime.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/utils/client_manager.dart';
+import 'package:qazchatmatrix/utils/file_selector.dart';
+import 'package:qazchatmatrix/utils/matrix_sdk_extensions/matrix_file_extension.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/show_text_input_dialog.dart';
+import 'package:qazchatmatrix/widgets/future_loading_dialog.dart';
 
 import '../../widgets/matrix.dart';
 import 'import_archive_dialog.dart';

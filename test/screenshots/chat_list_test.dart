@@ -1,14 +1,14 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/widgets/fluffy_chat_app.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_screenshot/golden_screenshot.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/widgets/fluffy_chat_app.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../utils/golden_locales.dart';
@@ -34,7 +34,7 @@ void main() {
               ScreenshotApp.withConditionalTitlebar(
                 title: AppSettings.applicationName.value,
                 device: device.device,
-                home: FluffyChatApp(
+                home: QazChatMatrixApp(
                   clients: [client],
                   store: prefs,
                   appLockSettings: (pincode: null, useBiometrics: false),

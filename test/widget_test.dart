@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -10,7 +10,7 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
-//import 'package:fluffychat/main.dart';
+//import 'package:qazchatmatrix/main.dart';
 
 import 'package:flutter_test/flutter_test.dart';
 
@@ -18,7 +18,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   testWidgets('Test if the app starts', (WidgetTester tester) async {
-    /* await tester.pumpWidget(FluffyChatApp(
+    /* await tester.pumpWidget(QazChatMatrixApp(
       client: await prepareTestClient(),
     ));*/
     return;

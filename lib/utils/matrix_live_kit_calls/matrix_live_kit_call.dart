@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -8,10 +8,10 @@ import 'dart:typed_data';
 
 import 'package:async/async.dart';
 import 'package:collection/collection.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/call_keys_event_content.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
 import 'package:matrix/matrix.dart' hide Result;
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/call_keys_event_content.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
 
 extension MatrixRtcClientExtension on Client {
   Future<List<String>> getLiveKitServiceUrls() async {

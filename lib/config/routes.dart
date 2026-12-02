@@ -1,47 +1,47 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:async';
 
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/pages/archive/archive.dart';
-import 'package:fluffychat/pages/bootstrap/bootstrap_page.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/pages/chat_access_settings/chat_access_settings_controller.dart';
-import 'package:fluffychat/pages/chat_details/chat_details.dart';
-import 'package:fluffychat/pages/chat_encryption_settings/chat_encryption_settings.dart';
-import 'package:fluffychat/pages/chat_list/chat_list.dart';
-import 'package:fluffychat/pages/chat_members/chat_members.dart';
-import 'package:fluffychat/pages/chat_permissions_settings/chat_permissions_settings.dart';
-import 'package:fluffychat/pages/chat_search/chat_search_page.dart';
-import 'package:fluffychat/pages/device_settings/device_settings.dart';
-import 'package:fluffychat/pages/intro/intro_page_presenter.dart';
-import 'package:fluffychat/pages/invitation_selection/invitation_selection.dart';
-import 'package:fluffychat/pages/login/login.dart';
-import 'package:fluffychat/pages/new_group/new_group.dart';
-import 'package:fluffychat/pages/new_private_chat/new_private_chat.dart';
-import 'package:fluffychat/pages/settings/settings.dart';
-import 'package:fluffychat/pages/settings_3pid/settings_3pid.dart';
-import 'package:fluffychat/pages/settings_chat/settings_chat.dart';
-import 'package:fluffychat/pages/settings_emotes/settings_emotes.dart';
-import 'package:fluffychat/pages/settings_homeserver/settings_homeserver.dart';
-import 'package:fluffychat/pages/settings_ignore_list/settings_ignore_list.dart';
-import 'package:fluffychat/pages/settings_notifications/settings_notifications.dart';
-import 'package:fluffychat/pages/settings_password/settings_password.dart';
-import 'package:fluffychat/pages/settings_security/settings_security.dart';
-import 'package:fluffychat/pages/settings_style/settings_style.dart';
-import 'package:fluffychat/pages/sign_in/sign_in_page.dart';
-import 'package:fluffychat/widgets/config_viewer.dart';
-import 'package:fluffychat/widgets/layouts/empty_page.dart';
-import 'package:fluffychat/widgets/layouts/two_column_layout.dart';
-import 'package:fluffychat/widgets/log_view.dart';
-import 'package:fluffychat/widgets/matrix.dart';
-import 'package:fluffychat/widgets/share_scaffold_dialog.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/themes.dart';
+import 'package:qazchatmatrix/pages/archive/archive.dart';
+import 'package:qazchatmatrix/pages/bootstrap/bootstrap_page.dart';
+import 'package:qazchatmatrix/pages/chat/chat.dart';
+import 'package:qazchatmatrix/pages/chat_access_settings/chat_access_settings_controller.dart';
+import 'package:qazchatmatrix/pages/chat_details/chat_details.dart';
+import 'package:qazchatmatrix/pages/chat_encryption_settings/chat_encryption_settings.dart';
+import 'package:qazchatmatrix/pages/chat_list/chat_list.dart';
+import 'package:qazchatmatrix/pages/chat_members/chat_members.dart';
+import 'package:qazchatmatrix/pages/chat_permissions_settings/chat_permissions_settings.dart';
+import 'package:qazchatmatrix/pages/chat_search/chat_search_page.dart';
+import 'package:qazchatmatrix/pages/device_settings/device_settings.dart';
+import 'package:qazchatmatrix/pages/intro/intro_page_presenter.dart';
+import 'package:qazchatmatrix/pages/invitation_selection/invitation_selection.dart';
+import 'package:qazchatmatrix/pages/login/login.dart';
+import 'package:qazchatmatrix/pages/new_group/new_group.dart';
+import 'package:qazchatmatrix/pages/new_private_chat/new_private_chat.dart';
+import 'package:qazchatmatrix/pages/settings/settings.dart';
+import 'package:qazchatmatrix/pages/settings_3pid/settings_3pid.dart';
+import 'package:qazchatmatrix/pages/settings_chat/settings_chat.dart';
+import 'package:qazchatmatrix/pages/settings_emotes/settings_emotes.dart';
+import 'package:qazchatmatrix/pages/settings_homeserver/settings_homeserver.dart';
+import 'package:qazchatmatrix/pages/settings_ignore_list/settings_ignore_list.dart';
+import 'package:qazchatmatrix/pages/settings_notifications/settings_notifications.dart';
+import 'package:qazchatmatrix/pages/settings_password/settings_password.dart';
+import 'package:qazchatmatrix/pages/settings_security/settings_security.dart';
+import 'package:qazchatmatrix/pages/settings_style/settings_style.dart';
+import 'package:qazchatmatrix/pages/sign_in/sign_in_page.dart';
+import 'package:qazchatmatrix/widgets/config_viewer.dart';
+import 'package:qazchatmatrix/widgets/layouts/empty_page.dart';
+import 'package:qazchatmatrix/widgets/layouts/two_column_layout.dart';
+import 'package:qazchatmatrix/widgets/log_view.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
+import 'package:qazchatmatrix/widgets/share_scaffold_dialog.dart';
 
 abstract class AppRoutes {
   static FutureOr<String?> loggedInRedirect(

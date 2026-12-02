@@ -1,21 +1,21 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/widgets/adaptive_dialogs/dialog_text_field.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/dialog_text_field.dart';
 
 import '../data/environment_constants.dart';
 import '../utils/fluffy_chat_tester.dart';
 import 'auth_flows.dart';
 
 Future<void> loginAndChatBackup(WidgetTester widgetTester) => widgetTester
-    .startFluffyChatTest()
+    .startQazChatMatrixTest()
     .then((tester) => tester._loginAndChatBackup());
 
-extension on FluffyChatTester {
+extension on QazChatMatrixTester {
   Future<void> _loginAndChatBackup() async {
     // Set up with only recovery key:
     await login();

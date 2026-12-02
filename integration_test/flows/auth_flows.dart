@@ -1,19 +1,19 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/pages/sign_in/view_model/model/public_homeserver_data.dart';
 
 import '../data/environment_constants.dart';
 import '../utils/fluffy_chat_tester.dart';
 
 Future<void> finalLogout(WidgetTester widgetTester) =>
-    widgetTester.startFluffyChatTest().then((tester) => tester.logout());
+    widgetTester.startQazChatMatrixTest().then((tester) => tester.logout());
 
-extension AuthFlows on FluffyChatTester {
+extension AuthFlows on QazChatMatrixTester {
   Future<void> initCryptoIdentity({String username = user1Name}) async {
     final passphrase = userPassphrases[username];
     if (passphrase != null) {

@@ -1,35 +1,35 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:developer';
 
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/routes.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/widgets/app_lock.dart';
-import 'package:fluffychat/widgets/layouts/call_overlay.dart';
-import 'package:fluffychat/widgets/theme_builder.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/config/routes.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/config/themes.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/widgets/app_lock.dart';
+import 'package:qazchatmatrix/widgets/layouts/call_overlay.dart';
+import 'package:qazchatmatrix/widgets/theme_builder.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../utils/custom_scroll_behaviour.dart';
 import 'matrix.dart';
 
-class FluffyChatApp extends StatelessWidget {
+class QazChatMatrixApp extends StatelessWidget {
   final Widget? testWidget;
   final List<Client> clients;
   final ({String? pincode, bool useBiometrics}) appLockSettings;
   final SharedPreferences store;
   final Locale? locale;
 
-  const FluffyChatApp({
+  const QazChatMatrixApp({
     super.key,
     this.testWidget,
     required this.clients,
@@ -52,7 +52,7 @@ class FluffyChatApp extends StatelessWidget {
       // Workaround for content sharings passed to go router:
       if ({
         'content',
-        'sharemedia-im.fluffychat.app',
+        'sharemedia-kz.qazchatmatrix.app',
       }.contains(state.uri.scheme)) {
         Logs().d('Ignore content sharing handling in go router', state.uri);
         return '/';

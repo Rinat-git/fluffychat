@@ -1,20 +1,20 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/trust_user_key_dialog.dart';
-import 'package:fluffychat/utils/markdown_context_builder.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/widgets/mxc_image.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 import 'package:pasteboard/pasteboard.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/pages/chat/trust_user_key_dialog.dart';
+import 'package:qazchatmatrix/utils/markdown_context_builder.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
+import 'package:qazchatmatrix/widgets/mxc_image.dart';
 import 'package:slugify/slugify.dart';
 
 import '../../widgets/avatar.dart';
@@ -406,7 +406,7 @@ class InputBar extends StatelessWidget {
           readOnly: readOnly,
           onEditingComplete: () {
             // To not lose focus on iOS:
-            // https://github.com/krille-chan/fluffychat/issues/2784
+            // https://github.com/krille-chan/QazChatMatrix/issues/2784
           },
           contextMenuBuilder: (c, e) => MarkdownContextBuilder(
             editableTextState: e,

@@ -1,19 +1,19 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:async/async.dart' show Result;
 import 'package:collection/collection.dart' show IterableExtension;
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/device_settings/device_settings_view.dart';
-import 'package:fluffychat/pages/key_verification/key_verification_dialog.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/encryption.dart';
 import 'package:matrix/matrix.dart' hide Result;
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/pages/device_settings/device_settings_view.dart';
+import 'package:qazchatmatrix/pages/key_verification/key_verification_dialog.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/show_text_input_dialog.dart';
+import 'package:qazchatmatrix/widgets/future_loading_dialog.dart';
 import 'package:url_launcher/url_launcher_string.dart';
 
 import '../../widgets/matrix.dart';

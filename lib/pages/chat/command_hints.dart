@@ -1,11 +1,11 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 // This file is auto-generated using scripts/generate_command_hints_glue.sh.
 
-import 'package:fluffychat/l10n/l10n.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
 
 String commandExample(String command) {
   switch (command) {

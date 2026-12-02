@@ -1343,7 +1343,7 @@
             }
         }
     },
-    "@newMessageInFluffyChat": {
+    "@newMessageInQazChatMatrix": {
         "type": "String",
         "placeholders": {}
     },

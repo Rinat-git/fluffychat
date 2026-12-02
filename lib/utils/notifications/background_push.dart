@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 // Copyright (C) 2020, 2021 Famedly GmbH
-// Copyright (C) 2021 Fluffychat
+// Copyright (C) 2021 QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -11,20 +11,20 @@ import 'dart:io';
 import 'dart:isolate';
 import 'dart:ui';
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/main.dart';
-import 'package:fluffychat/utils/notifications/fcm.dart';
-import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
-import 'package:fluffychat/utils/notifications/push_helper.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/widgets/fluffy_chat_app.dart';
-import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/config/setting_keys.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/main.dart';
+import 'package:qazchatmatrix/utils/notifications/fcm.dart';
+import 'package:qazchatmatrix/utils/notifications/notification_background_handler.dart';
+import 'package:qazchatmatrix/utils/notifications/push_helper.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
+import 'package:qazchatmatrix/widgets/fluffy_chat_app.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
 import 'package:unifiedpush/unifiedpush.dart';
 import 'package:unifiedpush_ui/unifiedpush_ui.dart';
 
@@ -68,7 +68,7 @@ class BackgroundPush {
           await notificationTap(
             NotificationResponseJson.fromJsonString(message),
             clients: clients,
-            router: FluffyChatApp.router,
+            router: QazChatMatrixApp.router,
             l10n: l10n,
           );
         } catch (e, s) {
@@ -87,7 +87,7 @@ class BackgroundPush {
             await notificationTap(
               NotificationResponseJson.fromJsonString(message),
               clients: clients,
-              router: FluffyChatApp.router,
+              router: QazChatMatrixApp.router,
               l10n: l10n,
             );
           } catch (e, s) {
@@ -103,7 +103,7 @@ class BackgroundPush {
         onDidReceiveNotificationResponse: (response) => notificationTap(
           response,
           clients: clients,
-          router: FluffyChatApp.router,
+          router: QazChatMatrixApp.router,
           l10n: l10n,
         ),
         onDidReceiveBackgroundNotificationResponse: notificationTapBackground,
@@ -214,8 +214,8 @@ class BackgroundPush {
     final legacyPushers = pushers.where(
       (pusher) =>
           pusher.appId == thisAppId || // To migrate older app-id format:
-          ((pusher.appId == 'chat.fluffy.fluffychat.data_message' ||
-                  pusher.appId == 'chat.fluffy.fluffychat') &&
+          ((pusher.appId == 'kz.qazchatmatrix.data_message' ||
+                  pusher.appId == 'kz.qazchatmatrix') &&
               pusher.pushkey == token),
     );
     for (final pusher in legacyPushers) {
@@ -307,7 +307,7 @@ class BackgroundPush {
         notificationTap(
           response,
           clients: clients,
-          router: FluffyChatApp.router,
+          router: QazChatMatrixApp.router,
           l10n: l10n,
         );
       }

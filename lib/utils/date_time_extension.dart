@@ -1,12 +1,12 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
 
 /// Provides extra functionality for formatting the time.
 extension DateTimeExtension on DateTime {
@@ -181,7 +181,7 @@ extension DateTimeExtension on DateTime {
     };
     final l10n24h = languages24Hour.contains(locale);
 
-    // https://github.com/krille-chan/fluffychat/pull/1457#discussion_r1836817914
+    // https://github.com/krille-chan/QazChatMatrix/pull/1457#discussion_r1836817914
     if (PlatformInfos.isIOS) {
       return mediaQuery24h || l10n24h;
     }

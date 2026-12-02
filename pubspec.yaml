@@ -1,13 +1,13 @@
 # SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-# SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+# SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-name: fluffychat
+name: qazchatmatrix
 description: Chat with your friends.
 publish_to: none
 # On version bump please also increase the build number (for F-Droid)
-version: 2.11.6+3580
+version: 0.0.1+1
 
 environment:
   sdk: ">=3.11.1 <4.0.0"
@@ -121,11 +121,11 @@ hooks:
       source: sqlcipher
 
 flutter_launcher_icons:
-  image_path: assets/logo/img/logo.png
+  image_path: assets/new/logo.png
   android: true
   adaptive_icon_foreground: assets/logo/img/logo_foreground.png
   adaptive_icon_background: assets/logo/img/logo_background.png
-  adaptive_icon_monochrome: assets/logo/img/logo_mono.png
+  #adaptive_icon_monochrome: assets/logo/img/logo_mono.png
   ios: true
   macos:
     generate: true

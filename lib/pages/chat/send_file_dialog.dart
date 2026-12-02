@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -10,21 +10,21 @@ import 'package:async/async.dart' show Result;
 import 'package:crop_image/crop_image.dart';
 import 'package:cross_file/cross_file.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/image_edit_geometry.dart';
-import 'package:fluffychat/pages/chat/trust_user_key_dialog.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_file_extension.dart';
-import 'package:fluffychat/utils/other_party_can_receive.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/utils/show_scaffold_dialog.dart';
-import 'package:fluffychat/utils/size_string.dart';
-import 'package:fluffychat/utils/start_push_foreground_service.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/dialog_text_field.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart' hide Result;
 import 'package:mime/mime.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/pages/chat/image_edit_geometry.dart';
+import 'package:qazchatmatrix/pages/chat/trust_user_key_dialog.dart';
+import 'package:qazchatmatrix/utils/matrix_sdk_extensions/matrix_file_extension.dart';
+import 'package:qazchatmatrix/utils/other_party_can_receive.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
+import 'package:qazchatmatrix/utils/show_scaffold_dialog.dart';
+import 'package:qazchatmatrix/utils/size_string.dart';
+import 'package:qazchatmatrix/utils/start_push_foreground_service.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
+import 'package:qazchatmatrix/widgets/adaptive_dialogs/dialog_text_field.dart';
 
 import '../../utils/resize_video.dart';
 

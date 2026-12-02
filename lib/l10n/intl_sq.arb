@@ -858,7 +858,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "@newMessageInFluffyChat": {
+    "@newMessageInQazChatMatrix": {
         "type": "String",
         "placeholders": {}
     },
@@ -1298,7 +1298,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "@fluffychat": {
+    "@QazChatMatrix": {
         "type": "String",
         "placeholders": {}
     },

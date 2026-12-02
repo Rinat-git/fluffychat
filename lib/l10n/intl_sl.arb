@@ -1141,7 +1141,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "@newMessageInFluffyChat": {
+    "@newMessageInQazChatMatrix": {
         "type": "String",
         "placeholders": {}
     },

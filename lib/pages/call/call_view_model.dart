@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -8,16 +8,6 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:collection/collection.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/error_reporter.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/call_keys_event_content.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
-import 'package:fluffychat/utils/notifications/call_kit_params.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/utils/position_from_build_context.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
-import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_callkit_incoming/flutter_callkit_incoming.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart' as rtc;
@@ -25,6 +15,16 @@ import 'package:just_audio/just_audio.dart';
 import 'package:livekit_client/livekit_client.dart' as lk;
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:qazchatmatrix/l10n/l10n.dart';
+import 'package:qazchatmatrix/utils/error_reporter.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/call_keys_event_content.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
+import 'package:qazchatmatrix/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
+import 'package:qazchatmatrix/utils/notifications/call_kit_params.dart';
+import 'package:qazchatmatrix/utils/platform_infos.dart';
+import 'package:qazchatmatrix/utils/position_from_build_context.dart';
+import 'package:qazchatmatrix/widgets/future_loading_dialog.dart';
+import 'package:qazchatmatrix/widgets/matrix.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 class CallViewModelState {
@@ -398,7 +398,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
             )
             ?.id;
         if (callKitId == null) {
-          final params = await buildFluffyChatCallKitParams(
+          final params = await buildQazChatMatrixCallKitParams(
             room,
             intent: intent,
           );

@@ -1,11 +1,11 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:fluffychat/config/app_config.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:qazchatmatrix/config/app_config.dart';
 
 class DialogTextField extends StatelessWidget {
   final TextEditingController? controller;

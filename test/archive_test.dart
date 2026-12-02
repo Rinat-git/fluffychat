@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2019-Present Christian Kußowski
-// SPDX-FileCopyrightText: 2019-Present Contributors to FluffyChat
+// SPDX-FileCopyrightText: 2019-Present Contributors to QazChatMatrix
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -7,7 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   testWidgets('Test if the widget can be created', (WidgetTester tester) async {
-    /*await tester.pumpWidget(FluffyChatApp(
+    /*await tester.pumpWidget(QazChatMatrixApp(
       testWidget: Archive(),
       testClient: await testClient(loggedIn: true),
     ));*/
